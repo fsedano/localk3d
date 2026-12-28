@@ -1,6 +1,6 @@
 module fsedano.net/actor
 
-go 1.23.4
+go 1.24
 
 require (
 	github.com/dapr/go-sdk v1.11.0
@@ -15,7 +15,7 @@ require (
 	github.com/dapr/dapr v1.14.0 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.3 // indirect
 	github.com/gin-contrib/sse v0.1.0 // indirect
-	github.com/go-chi/chi/v5 v5.1.0 // indirect
+	github.com/go-chi/chi/v5 v5.4.0 // indirect
 	github.com/go-playground/locales v0.14.1 // indirect
 	github.com/go-playground/universal-translator v0.18.1 // indirect
 	github.com/go-playground/validator/v10 v10.20.0 // indirect
